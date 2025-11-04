@@ -28,3 +28,4 @@ func (c *SafeCounter) Value() int {
 	defer c.mu.Unlock()
 	return c.value
 }
+
